@@ -1,6 +1,10 @@
 # Changelog
 
-## 4.3.5 (Current Patch)
+## Future patches after 4.4.0
+
+- Maintaining this specific changelog has been a lot of work, so please look at the individual change logs on my mods! Sorry!
+
+## 4.3.5
 
 - Fixed some older descriptions that got changed in the Hallowed Concepts Launch.
 

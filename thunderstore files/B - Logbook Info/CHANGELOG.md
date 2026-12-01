@@ -1,8 +1,12 @@
 # Changelog
 
-## 4.3.5 (Current Patch)
+## 4.4.1 (Current Patch)
 
-- Fixed some older descriptions that got changed in the Hallowed Concepts Launch.
+- Updated previous text for the 1.5.1 update. I still need to add DLC4 content! Will do this when possible.
+
+## 4.4.0
+
+- Skipped, changed in other modpack parts
 
 ## 4.3.4
 

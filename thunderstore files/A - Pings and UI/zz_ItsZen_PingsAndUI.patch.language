@@ -26,7 +26,7 @@
         "TELEPORTER_NAME": "<style=cDeath>Teleporter <sprite name=\"TP\" tint=1></style>",
         "OBJECTIVE_CHARGE_TELEPORTER_OOB": "Enter the <style=cDeath>Teleporter <sprite name=\"TP\" tint=1> zone!</style> ({0}%)",
         "LUNAR_TELEPORTER_ACTIVE": "<style=cWorldEvent>The </style><style=cIsLunar>Primordial Teleporter <sprite name=\"TP\" tint=1></style><style=cWorldEvent> aligns with <style=cIsLunar><sprite name=\"LunarCoin\" tint=1> The Moon <sprite name=\"LunarCoin\" tint=1></style></style>",
-        "LUNAR_TELEPORTER_IDLE": "<style=cWorldEvent>The </style><style=cIsLunar>Primordial Teleporter <sprite name=\"TP\" tint=1></style><style=cWorldEvent> aligns with <style=cIsHealing><sprite name=\"CloudRight\" tint=1>   The Planet    <sprite name=\"CloudLeft\" tint=1></style></style>",
+        "LUNAR_TELEPORTER_IDLE": "<style=cWorldEvent>The </style><style=cIsLunar>Primordial Teleporter <sprite name=\"TP\" tint=1></style><style=cWorldEvent> aligns with <style=cIsHealing>   <sprite name=\"CloudLeft\" tint=1> The Planet <sprite name=\"CloudRight\" tint=1>   </style></style>",
         "LUNAR_TELEPORTER_BEGIN_CONTEXT": "<style=cIsLunar>Activate Primordial Teleporter <sprite name=\"TP\" tint=1>..?</style>",
         "LUNAR_TELEPORTER_END_CONTEXT": "<style=cIsLunar>Enter Primordial Teleporter <sprite name=\"TP\" tint=1></style>",
         "LUNAR_TELEPORTER_NAME": "<style=cIsLunar>Primordial Teleporter <sprite name=\"TP\" tint=1></style>",
@@ -62,9 +62,9 @@
 
         "BG__SAD": "----Stage & Monster-Based Alerts / Dialogue----",
         "MONSTER_PICKUP": "<b><style=cWorldEvent><style=cIsHealth>{0}</style> picked up {1}{2}</style></b>",
-        "STONEGATE_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   An ancient gate begins to shift..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "VULTURE_EGG_BEGIN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   The whirring grows loud.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "VULTURE_EGG_WARNING": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You hear a distant whirring..   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "STONEGATE_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> An ancient gate begins to shift..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "VULTURE_EGG_BEGIN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> The whirring grows loud.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "VULTURE_EGG_WARNING": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You hear a distant whirring..<sprite name=\"CloudRight\" tint=1>   </style></b>",
         "BROTHERHURT_DEATH_1": "NO... NOT NOW...\n<style=cDeath><size=100%><sprite name=\"Skull\" tint=1> Mithrix has lost his kingdom. <sprite name=\"Skull\" tint=1></size></style>",
         "BROTHERHURT_DEATH_2": "WHY... WHY NOW...?\n<style=cDeath><size=100%><sprite name=\"Skull\" tint=1> The war finally ends. <sprite name=\"Skull\" tint=1></size></style>",
         "BROTHERHURT_DEATH_3": "NO... NO...!\n<style=cDeath><size=100%><sprite name=\"Skull\" tint=1> 『DESTRUCTION. SECURE. VALUABLE DATA. SAVE.】 <sprite name=\"Skull\" tint=1></size></style>",
@@ -73,27 +73,27 @@
         "BROTHERHURT_DEATH_6": "BROTHER... PERHAPS... WE WILL GET IT RIGHT... NEXT TIME...\n<style=cDeath><size=100%><sprite name=\"Skull\" tint=1> Mithrix stares into the well, dreaming of worms. <sprite name=\"Skull\" tint=1></size></style>",
 
         "BG__PO": "----Portals and Orbs----",
-        "PORTAL_SHOP_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A blue portal appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_SHOP_WILL_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A blue orb appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_MS_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A celestial portal appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_MS_WILL_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A celestial orb appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_GOLDSHORES_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A gold portal appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_GOLDSHORES_WILL_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A gold orb appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "PORTAL_SHOP_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A blue portal appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_SHOP_WILL_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A blue orb appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_MS_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A celestial portal appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_MS_WILL_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A celestial orb appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_GOLDSHORES_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A gold portal appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_GOLDSHORES_WILL_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A gold orb appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
         "BG__BSD": "----Bazzar Seer / Dreams----",
-        "BAZAAR_SEER_BLACKBEACH": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of waves, crashing on cliffsides.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_GOLEMPLAINS": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of rolling hills.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_LAKES": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of sweet fruits, and bitter promises.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_GOOLAKE": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of sand beneath your feet.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_FOGGYSWAMP": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of twisting roots.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_FROZENWALL": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of quiet snowfall.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_WISPGRAVEYARD": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of wind, blowing through trees.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_DAMPCAVESIMPLE": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of fire.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_SHIPGRAVEYARD": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of wind.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_ROOTJUNGLE": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of violent growth.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_SKYMEADOW": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of serenity.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_MOON": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of glass and dirt.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_GOLDSHORES": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of wealth.   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "BAZAAR_SEER_BLACKBEACH": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of waves, crashing on cliffsides.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_GOLEMPLAINS": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of rolling hills.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_LAKES": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of sweet fruits, and bitter promises.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_GOOLAKE": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of sand beneath your feet.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_FOGGYSWAMP": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of twisting roots.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_FROZENWALL": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of quiet snowfall.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_WISPGRAVEYARD": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of wind, blowing through trees.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_DAMPCAVESIMPLE": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of fire.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_SHIPGRAVEYARD": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of wind.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_ROOTJUNGLE": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of violent growth.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_SKYMEADOW": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of serenity.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_MOON": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of glass and dirt.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_GOLDSHORES": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of wealth.<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
         "BG__FE": "----Family Events----",
         "FAMILY_BEETLE": "<b><style=cDeath>[WARNING]</style><style=cWorldEvent> The ground begins to shift beneath you..</style></b>",
@@ -129,13 +129,13 @@
         "VOIDLOCKBOX_DESCRIPTION": "Only spawns when a survivor holds the void item \"Encrusted Key\" and will drop a Void Potential item. (41.66%/<style=cIsHealing>41.66%</style>/<style=cIsHealth>16.66%</style>)",
 
         "DLC1__SAD": "----Stage & Monster-Based Alerts / Dialogue----",
-        "VOIDCAMP_COMPLETE": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   The Void Seed collapses.   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "VOIDCAMP_COMPLETE": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> The Void Seed collapses.<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
         "DLC1__PO": "----Portals and Orbs----",
-        "PORTAL_VOID_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A <style=cIsVoid>purple portal</style> appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_VOID_WILL_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A <style=cIsVoid>purple orb</style> appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_DEEPVOID_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A <style=cIsVoid>darkly purple portal</style> appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_DEEPVOID_WILL_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A <style=cIsVoid>darkly purple orb</style> appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "PORTAL_VOID_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A <style=cIsVoid>purple portal</style> appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_VOID_WILL_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A <style=cIsVoid>purple orb</style> appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_DEEPVOID_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A <style=cIsVoid>darkly purple portal</style> appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_DEEPVOID_WILL_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A <style=cIsVoid>darkly purple orb</style> appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
         "DLC1__FE": "----Family Events----",
         "FAMILY_ACIDLARVA": "<b><style=cDeath>[WARNING]</style><style=cWorldEvent> The air smells foul..</style></b>",
@@ -144,10 +144,10 @@
         "FAMILY_VOID": "<b><style=cDeath>[WARNING]</style><style=cWorldEvent> The Void has become curious..</style></b>",
 
         "DLC1__BSD": "----Bazzar Seer / Dreams----",
-        "BAZAAR_SEER_SNOWYFOREST": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of fire and ice.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_ANCIENTLOFT": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of clarity.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_SULFURPOOLS": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of brimstone.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_VOIDSTAGE": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of potential.   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "BAZAAR_SEER_SNOWYFOREST": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of fire and ice.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_ANCIENTLOFT": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of clarity.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_SULFURPOOLS": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of brimstone.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_VOIDSTAGE": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of potential.<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
 
 
@@ -158,14 +158,14 @@
             "DLC2__Start": "============DLC 2============="
         },
         "DLC2__BSD": "----Bazzar Seer / Dreams----",
-        "BAZAAR_SEER_LAKESNIGHT": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of falls, erupting from the flora.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_VILLAGE": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of lost poetry.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_VILLAGENIGHT": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of stabbing shards.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_LEMURIANTEMPLE": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of refuge.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_HABITAT": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of vines, cutting through the sky.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_HABITATFALL": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of golden leaves.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_HELMINTH": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of worms.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_MERIDIAN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of rebirth.   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "BAZAAR_SEER_LAKESNIGHT": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of falls, erupting from the flora.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_VILLAGE": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of lost poetry.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_VILLAGENIGHT": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of stabbing shards.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_LEMURIANTEMPLE": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of refuge.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_HABITAT": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of vines, cutting through the sky.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_HABITATFALL": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of golden leaves.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_HELMINTH": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of worms.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_MERIDIAN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of rebirth.<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
         "DLC2__SAD": "----Stage & Monster-Based Alerts / Dialogue----",
         "FALSESONBOSS_DEATH_1": "This cannot be... my end.\n<style=cDeath><size=100%><sprite name=\"Skull\" tint=1> The False Son shatters into dust. <sprite name=\"Skull\" tint=1></size></style>",
@@ -176,8 +176,8 @@
         "FALSESONBOSS_DEATH_6": "Shackles... locked in golden shackles...\n<style=cDeath><size=100%><sprite name=\"Skull\" tint=1> The Aurelionite's chains shudder. <sprite name=\"Skull\" tint=1></size></style>",
 
         "DLC2__PO": "----Portals and Orbs----",
-        "PORTAL_STORM_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   The storm beckons.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_STORM_WILL_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You hear thunder rumbling.   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "PORTAL_STORM_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> The storm beckons.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_STORM_WILL_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You hear thunder rumbling.<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
 
 
@@ -193,25 +193,25 @@
         "FAMILY_VULTURE": "<b><style=cDeath>[WARNING]</style><style=cWorldEvent> A committee swarms above..</style></b>",
 
         "DLC3__BSD": "----Bazzar Seer / Dreams----",
-        "BAZAAR_SEER_CONDUITCANYON": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of flowing power.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_IRONALLUVIUM": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of attracting forces.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_IRONALLUVIUM2": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of repelling forces.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_NEST": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of frost and metal.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_REPURPOSEDCRATER": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of an oasis.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_SOLUTIONALHAUNT": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of cavernous depths.   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "BAZAAR_SEER_CONDUITCANYON": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of flowing power.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_IRONALLUVIUM": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of attracting forces.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_IRONALLUVIUM2": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of repelling forces.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_NEST": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of frost and metal.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_REPURPOSEDCRATER": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of an oasis.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_SOLUTIONALHAUNT": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of cavernous depths.<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
         "DLC3__SAD": "----Stage & Monster-Based Alerts / Dialogue----",
-        "CONDUITCANYON_SKIP_BARRIER": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   Intrusion detected: rerouting power to security team dispatch.   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "CONDUITCANYON_SKIP_BARRIER": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> Intrusion detected: rerouting power to security team dispatch.<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
 
         "DLC3__PO": "----Portals and Orbs----",
-        "ACCESSCODES_PORTAL_WILL_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   Access granted..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "ACCESSCODES_RESET": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   Access denied..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "ACCESSCODES_SOLUS_FIGHT_DEFEATED": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   Collective enemy identified. Integrating analytics..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "ACCESSCODES_SPAWNED": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   Connection established..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "ACCESSCODES_BOSS_BEGIN_TRIAL": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   Unbound signature detected. Beginning assimilation.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_SOLUSSHOP_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A virtual portal appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_SOLUSSHOP_WILL_OPEN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A virtual orb appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "ACCESSCODES_PORTAL_WILL_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> Access granted..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "ACCESSCODES_RESET": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> Access denied..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "ACCESSCODES_SOLUS_FIGHT_DEFEATED": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> Collective enemy identified. Integrating analytics..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "ACCESSCODES_SPAWNED": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> Connection established..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "ACCESSCODES_BOSS_BEGIN_TRIAL": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> Unbound signature detected. Beginning assimilation.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_SOLUSSHOP_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A virtual portal appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_SOLUSSHOP_WILL_OPEN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A virtual orb appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
 
 
@@ -220,8 +220,8 @@
             "DLC4__Start": "============DLC 4============="
         },
         "DLC4__IN": "----Interactables / Pickups----",
-        "CURSEDBOOK_READY_FOR_SACRIFICE": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   The N'tormat shudders in anticipation..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "TRIALGONG_ACTIVATION_MESSAGE": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   She beckons..   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "CURSEDBOOK_READY_FOR_SACRIFICE": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> The N'tormat shudders in anticipation..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "TRIALGONG_ACTIVATION_MESSAGE": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> She beckons..<sprite name=\"CloudRight\" tint=1>   </style></b>",
         "SHRINE_CURSE_USE_MESSAGE_2P": "<style=cShrine><b>You begin to seek patronage of a higher power.</style></b></color>",
         "SHRINE_CURSE_USE_MESSAGE": "<style=cShrine><b>{0} seeks patronage of a higher power.</style></b></color>",
         "SHRINE_CATASTROPHE_USE_MESSAGE": "<style=cShrine><b>The soul-binding trial awaits...</style></b></color>",
@@ -233,15 +233,16 @@
 
 
         "DLC4__BSD": "----Bazzar Seer / Dreams----",
-        "BAZAAR_SEER_SANCTUM": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of great vaulted halls.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_FUNGAL": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of a vast underground cavern.   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "BAZAAR_SEER_MIRE": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   You dream of a mire.   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "BAZAAR_SEER_SANCTUM": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of great vaulted halls.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_FUNGAL": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of a vast underground cavern.<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "BAZAAR_SEER_MIRE": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> You dream of a mire.<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
 
         "DLC4__SAD": "----Stage & Monster-Based Alerts / Dialogue----",
-        "WAKE_SPAWNED": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A wave of dread fog rolls in...   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "QUEST_TRIAL_SUCCESS": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   Your reckoning wanes...   <sprite name=\"CloudLeft\" tint=1></style></b>",
-
+        "WAKE_SPAWNED": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A wave of dread fog rolls in...<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "QUEST_TRIAL_SUCCESS": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> Your reckoning wanes...<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "HALLOWED_SHRINE_APPEAR": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> N'kuhana offers a bargain..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "HEXES_DISAPPEAR": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> N'kuhana laughs at your cowardice..<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
         "DLC4__TEL": "----Teleporter Alerts / Dialogue----",
         "TELEPORTER_CATASTROPHE_LESSER_MINES": "<b><style=cDeath>[WARNING]</style><style=cWorldEvent> The dead strike back...</b></style>",
@@ -252,10 +253,10 @@
 
 
         "DLC4__PO": "----Portals and Orbs----",
-        "PORTAL_TRIAL_PREVIEW": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   An Anima Orb appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_TRIAL_SPAWN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   An Anima Portal appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_CHAMP_RUSH_SPAWN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A ritual portal appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
-        "PORTAL_CHAMP_RUSH_EXIT_SPAWN": "<b><style=cWorldEvent><sprite name=\"CloudRight\" tint=1>   A portal to the mortal plane appears..   <sprite name=\"CloudLeft\" tint=1></style></b>",
+        "PORTAL_TRIAL_PREVIEW": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> An Anima Orb appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_TRIAL_SPAWN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> An Anima Portal appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_CHAMP_RUSH_SPAWN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A ritual portal appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "PORTAL_CHAMP_RUSH_EXIT_SPAWN": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A portal to the mortal plane appears..<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
 
 

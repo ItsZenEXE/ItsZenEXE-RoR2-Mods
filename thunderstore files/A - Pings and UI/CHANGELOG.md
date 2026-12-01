@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.4.1 (Current Patch)
+
+- Adjusted the way the world event clouds show. This will be adjusted further in the future.
+- Added 1.5.1 update content.
+
 ## 4.4.0
 
 - Fixed some styling Errors

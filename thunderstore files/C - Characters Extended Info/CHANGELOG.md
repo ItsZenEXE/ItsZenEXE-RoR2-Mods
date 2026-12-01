@@ -1,6 +1,10 @@
 # Changelog
 
-## 4.3.5 (Current Patch)
+## 4.4.1 (Current Patch)
+
+- Updated descriptions for the 1.5.1 update. Some may be a little out of date, will go through and try to catch these soon!
+
+## 4.3.5
 
 - Fixed some older descriptions that got changed in the Hallowed Concepts Launch.
 
