@@ -241,7 +241,8 @@
         "DLC4__SAD": "----Stage & Monster-Based Alerts / Dialogue----",
         "WAKE_SPAWNED": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> A wave of dread fog rolls in...<sprite name=\"CloudRight\" tint=1>   </style></b>",
         "QUEST_TRIAL_SUCCESS": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> Your reckoning wanes...<sprite name=\"CloudRight\" tint=1>   </style></b>",
-
+        "HALLOWED_SHRINE_APPEAR": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> N'kuhana offers a bargain..<sprite name=\"CloudRight\" tint=1>   </style></b>",
+        "HEXES_DISAPPEAR": "<b><style=cWorldEvent>  <sprite name=\"CloudLeft\" tint=1> N'kuhana laughs at your cowardice..<sprite name=\"CloudRight\" tint=1>   </style></b>",
 
         "DLC4__TEL": "----Teleporter Alerts / Dialogue----",
         "TELEPORTER_CATASTROPHE_LESSER_MINES": "<b><style=cDeath>[WARNING]</style><style=cWorldEvent> The dead strike back...</b></style>",
